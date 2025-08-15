@@ -1,0 +1,81 @@
+Venture Builder AI
+Venture Builder AI is an immersive 3D office environment built using Python, PyGame, and OpenGL, featuring AI-powered non-player characters (NPCs) that bring dynamic interactions to the virtual workspace. This project combines procedural texture generation with advanced AI capabilities to create a rich, interactive experience for users exploring a virtual office setting.
+Features
+
+3D Environment Rendering: Utilizes PyGame and OpenGL to create a fully navigable 3D office space with realistic visuals.
+Procedurally Generated Textures: Automatically generates wall, floor, and ceiling textures for a unique aesthetic.
+AI-Powered Interactions: Integrates with the OpenAI API to enable intelligent, context-aware NPC conversations and behaviors.
+Modular Design: Structured codebase for easy extension and customization.
+
+Prerequisites
+
+Python 3.8 or higher
+OpenGL support (ensure your system has a compatible GPU and drivers)
+PyGame library
+
+Installation
+
+Set Up a Virtual Environment:
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+
+Install Dependencies:
+pip install -r requirements.txt
+
+
+Configure Environment Variables:Create a .env file in the project root and add your OpenAI API key:
+OPENAI_API_KEY=your_api_key_here
+
+
+
+Project Structure
+venture-builder-ai/
+├── textures/           # Generated texture files
+│   ├── wall.png
+│   ├── floor.png
+│   └── ceiling.png
+├── texture_generator.py # Script for generating textures
+├── requirements.txt    # Project dependencies
+├── .env               # Environment variables (not tracked in version control)
+├── app.py             # Main application script
+└── README.md          # Project documentation
+
+Usage
+
+Generate Textures (if not already present):
+python texture_generator.py
+
+
+Run the Application:
+python app.py
+
+This launches the 3D office environment, where you can navigate the space and interact with AI-powered NPCs.
+
+
+Contributing
+Contributions are welcome! To contribute:
+
+Fork the repository on GitHub.
+Create a feature branch:git checkout -b feature/amazing-feature
+
+
+Commit your changes:git commit -m 'Add some amazing feature'
+
+
+Push to your branch:git push origin feature/amazing-feature
+
+
+Open a Pull Request on GitHub.
+
+Please ensure your code follows the project's coding standards and includes appropriate documentation.
+License
+This project is licensed under the MIT License. See the LICENSE file for details.
+Acknowledgments
+
+OpenAI: For providing the AI capabilities that power NPC interactions.
+PyGame Community: For the robust gaming framework used in this project.
+OpenGL: For enabling high-performance 3D rendering.
+
+Contact
+For questions, suggestions, or issues, please open an issue on the GitHub repository or contact the maintainers.
